@@ -11,8 +11,9 @@ import rockRoll from './assets/rock-roll.webp'
 import afterWork from './assets/after-work.webp'
 import websiteOffer from './assets/website-offer.webp'
 
-export const PHONE = '918248703767'
-export const PHONE_LABEL = '82487 03767'
+export const PHONE = '916374348574'
+export const PHONE_LABEL = '63743 48574'
+export const EMAIL = 'gainmedia3@gmail.com'
 export const INSTAGRAM = 'https://www.instagram.com/gainmedia3'
 export const MAPS =
   'https://www.google.com/maps/search/?api=1&query=77-A%20Mariamman%20Koil%20Street%2C%20Gundu%20Salai%20Road%2C%20Karamanikuppam%2C%20Puducherry%20605005'
@@ -28,6 +29,23 @@ export const NAV = [
   ['prices', 'Prices'],
   ['work', 'Work'],
   ['contact', 'Contact'],
+]
+
+// Places a visitor can tap. The second part finishes the WhatsApp message: "I'm in Kerala."
+export const REGIONS = [
+  ['Tamil Nadu', 'in Tamil Nadu'],
+  ['Puducherry', 'in Puducherry'],
+  ['Kerala', 'in Kerala'],
+  ['Karnataka', 'in Karnataka'],
+  ['Andhra Pradesh', 'in Andhra Pradesh'],
+  ['Telangana', 'in Telangana'],
+  ['Rest of India', 'outside South India'],
+]
+
+export const ORDER_STEPS = [
+  ['Message us', 'Tell us on WhatsApp what you need: a website, a reel or a poster.'],
+  ['Send your details', 'Share your logo, photos, videos and text online.'],
+  ['Get it online', 'We send your finished design or video, or put your website live.'],
 ]
 
 export const SERVICES = [

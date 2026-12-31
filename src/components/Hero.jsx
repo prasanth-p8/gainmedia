@@ -130,7 +130,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: EASE, delay: 0.6 }}
           >
-            <p>Photography, videography, reels, designs and websites for businesses and events in Puducherry.</p>
+            <p>Photography, videography, reels, designs and websites for businesses across South India and beyond.</p>
             <div className="act">
               <a className="btn" href={ASK_SERVICES} target="_blank" rel="noopener">WhatsApp us</a>
               <a className="btn ghost" href="#work">See our work</a>

@@ -1,11 +1,12 @@
 import { motion } from 'motion/react'
-import { ASK_SERVICES, INSTAGRAM, MAPS, PHONE, PHONE_LABEL } from '../data.js'
+import { ASK_SERVICES, EMAIL, INSTAGRAM, MAPS, PHONE, PHONE_LABEL } from '../data.js'
 import { Arrow } from './Icons.jsx'
 import Footer from './Footer.jsx'
 
 const WAYS = [
   ['WhatsApp', PHONE_LABEL, ASK_SERVICES],
   ['Call', PHONE_LABEL, `tel:+${PHONE}`],
+  ['Email', EMAIL, `mailto:${EMAIL}`],
   ['Instagram', '@gainmedia3', INSTAGRAM],
 ]
 
@@ -42,7 +43,7 @@ export default function Contact() {
           </motion.div>
           <div className="adr">
             <address>
-              <b>Visit us</b>
+              <b>Our office</b>
               77-A, First Floor, Mariamman Koil Street,<br />
               Gundu Salai Road, Karamanikuppam,<br />
               Puducherry 605005

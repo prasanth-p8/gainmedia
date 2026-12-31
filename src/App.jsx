@@ -4,6 +4,7 @@ import Hero from './components/Hero.jsx'
 import Services from './components/Services.jsx'
 import Prices from './components/Prices.jsx'
 import Work from './components/Work.jsx'
+import Reach from './components/Reach.jsx'
 import Contact from './components/Contact.jsx'
 
 export default function App() {
@@ -15,6 +16,7 @@ export default function App() {
         <Services />
         <Prices />
         <Work />
+        <Reach />
       </main>
       <Contact />
     </MotionConfig>

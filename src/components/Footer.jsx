@@ -1,10 +1,11 @@
 import logoWide from '../assets/logo-wide.png'
-import { ASK_SERVICES, INSTAGRAM, NAV, PHONE } from '../data.js'
+import { ASK_SERVICES, EMAIL, INSTAGRAM, NAV, PHONE } from '../data.js'
 
 const CONNECT = [
   ['WhatsApp', ASK_SERVICES],
   ['Instagram', INSTAGRAM],
   ['Call us', `tel:+${PHONE}`],
+  ['Email us', `mailto:${EMAIL}`],
 ]
 
 export default function Footer() {
