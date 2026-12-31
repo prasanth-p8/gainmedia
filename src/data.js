@@ -42,6 +42,12 @@ export const REGIONS = [
   ['Rest of India', 'outside South India'],
 ]
 
+// Shown under the prices and under the ordering steps.
+export const TRAVEL_NOTE = {
+  title: 'Photo and video shoots outside Puducherry',
+  text: 'Travel charges are extra and depend on your location. We’ll confirm the cost before you book.',
+}
+
 export const ORDER_STEPS = [
   ['Message us', 'Tell us on WhatsApp what you need: a website, a reel or a poster.'],
   ['Send your details', 'Share your logo, photos, videos and text online.'],

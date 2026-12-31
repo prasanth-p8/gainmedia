@@ -1,6 +1,6 @@
 import { useRef } from 'react'
 import { motion, useInView, useReducedMotion } from 'motion/react'
-import { ask } from '../data.js'
+import { ask, TRAVEL_NOTE } from '../data.js'
 import Tilt from './Tilt.jsx'
 
 /** Price whose digits roll into place the first time it is seen. */
@@ -79,6 +79,7 @@ export default function Prices() {
             <a className="btn b2" href={ask('a poster design')} target="_blank" rel="noopener">Ask for a design</a>
           </Tilt>
         </div>
+        <p className="travel"><b>{TRAVEL_NOTE.title}</b> {TRAVEL_NOTE.text}</p>
       </div>
     </section>
   )

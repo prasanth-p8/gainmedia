@@ -1,5 +1,5 @@
 import { motion } from 'motion/react'
-import { ask, ORDER_STEPS, REGIONS } from '../data.js'
+import { ask, ORDER_STEPS, REGIONS, TRAVEL_NOTE } from '../data.js'
 
 const flip = {
   hidden: { opacity: 0, y: 30, rotateX: -70 },
@@ -36,6 +36,7 @@ export default function Reach() {
             </li>
           ))}
         </ol>
+        <p className="travel"><b>{TRAVEL_NOTE.title}</b> {TRAVEL_NOTE.text}</p>
       </div>
     </section>
   )

@@ -253,6 +253,9 @@ h1 { font-size: clamp(40px, 6.3vw, 88px); line-height: 1.04; letter-spacing: -.0
 .steps span { font-size: 44px; font-weight: 800; line-height: 1; letter-spacing: -.04em; }
 .steps h4 { margin: 12px 0 6px; font-size: 21px; font-weight: 800; line-height: 1.2; }
 
+.travel { max-width: 62ch; margin-top: clamp(28px, 3vw, 44px); font-size: 18px; }
+.travel b { display: block; font-weight: 800; }
+
 /* Contact */
 #contact { background: var(--navy); color: #fff; overflow: clip; }
 #contact h2 { font-size: clamp(38px, 7.4vw, 96px); max-width: 14ch; letter-spacing: -.035em; }
